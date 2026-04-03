@@ -91,40 +91,27 @@ The app has **3 roles**. Each role has a fixed set of permissions stored in `moc
 
 ### Role Summary
 
-| Role                    | Icon | Who They Are           |
-|-------------------------|------|------------------------|
-| **Manager** `manager`   | 👑   | Salon owner / manager  |
-| **Admin** `admin`       | 📋   | Receptionist at front desk |
-| **Staff** `staff`       | ✂️   | Stylist working in salon |
+| Role                    | Who They Are            |
+|-----------------------|-------------------------- |
+| **Manager** `manager` | Salon owner / manager     |
+| **Admin** `admin`     | Receptionist at front desk |
+| **Staff** `staff`     | Stylist working in salon   |
 
-### Permission Matrix
-
-| Permission      | Manager 👑 | Admin 📋 | Staff ✂️ |
-|-----------------|:----------:|:--------:|:--------:|
-| `appt.read`     | ✅          | ✅        | ✅        |
-| `appt.create`   | ✅          | ✅        | ❌        |
-| `appt.update`   | ✅          | ✅        | ❌        |
-| `appt.delete`   | ✅          | ✅        | ❌        |
-| `appt.move`     | ✅          | ✅        | ❌        |
-| `staff.read`    | ✅          | ✅        | ✅        |
-| `staff.manage`  | ✅          | ❌        | ❌        |
-| `settings.edit` | ✅          | ❌        | ❌        |
-| `reports.view`  | ✅          | ❌        | ❌        |
 
 ### What Each Role Can Do
 
-**Manager 👑**
+**Manager**
 - Full access to everything
 - Can create, edit, delete, move any appointment
 - Can add, edit, remove stylists
 - Access to settings and reports
 
-**Admin 📋 (Receptionist)**
+**Admin**
 - Can create, edit, delete, move appointments
 - Can read staff list
 - Cannot manage stylists or access settings
 
-**Staff ✂️ (Stylist)**
+**Staff**
 - Can only view appointments (read-only)
 - Cannot drag, edit, create, or delete appointments
 - No edit/delete buttons shown in UI
